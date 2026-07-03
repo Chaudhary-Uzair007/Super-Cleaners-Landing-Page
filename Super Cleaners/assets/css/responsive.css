@@ -1,0 +1,204 @@
+/* For Tablet Screen (1024)*/
+
+@media (max-width:1024px) {
+    .main-banner .banner img {
+    margin-top: 20px;
+    height: 365px;
+    width: 500px;
+    margin-left: 50px;
+}
+
+    .customers-says h2{
+        font-size: 20px;
+    }
+
+    .main-banner .banner{
+        margin-top: 40px;
+    }
+
+    .footer img {
+    width: 190px;
+    margin-bottom: 40px;
+}
+}
+
+/* For Tablet Screen ( 992 to 767 ) */
+
+@media(max-width:992px){
+
+
+    .main-header .logo{
+      text-align: center;
+    }
+
+
+    .main-menu{
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .main-menu ul{
+        gap: 15px;
+    }
+
+    .banner-caption{
+        margin-top: 50px;
+    }
+
+    .main-banner .banner img{
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .about-us-left-pic img,
+    .about-us-services{
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+
+/* For Mobile Screen ( 0 to 768 ) */
+
+@media(max-width:768px){
+
+    /* Header */
+
+    .logo{
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .main-menu{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main-menu ul{
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .main-menu .btn{
+        margin-top: 15px;
+    }
+
+
+    /* Banner */
+
+    .banner-caption{
+        margin-top: 30px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .banner-caption span{
+        width: 100%;
+    }
+
+    .main-banner .banner img{
+        width: 100%;
+        height: auto;
+        margin: 30px 0 0 0;
+    }
+
+
+    /* About */
+
+    .about .container{
+        padding: 25px;
+    }
+
+    .about-us-left-pic img{
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .about-us-services{
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Services */
+
+    .cleaning-services .col-lg-4{
+        margin-bottom: 30px;
+    }
+
+
+    /* We are fast */
+
+    .we-are-fast-right-col{
+        padding: 20px;
+        text-align: center;
+    }
+
+    .our-stats-cards{
+        margin-bottom: 20px;
+    }
+
+
+    /* We make cleaning easy */
+
+    .we-make-cleaning-easy{
+        text-align: center;
+    }
+
+    .we-make-cleaning-easy img{
+        width: 100%;
+        height: auto;
+        margin-top: 30px;
+    }
+
+
+    /* Customers */
+
+    .customers-says{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .blue-pill{
+        width: 100%;
+    }
+
+
+    /* Pre footer */
+
+    .pre-footer-bar .col-lg-2{
+        margin-bottom: 20px;
+    }
+
+
+    /* Footer */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer .col-lg-3{
+        margin-bottom: 40px;
+    }
+
+    
+
+
+    /* End */
+
+    .end{
+        text-align: center;
+    }
+
+    .end .right{
+        margin-top: 20px;
+        justify-content: center;
+        text-align: center;
+    }
+
+}

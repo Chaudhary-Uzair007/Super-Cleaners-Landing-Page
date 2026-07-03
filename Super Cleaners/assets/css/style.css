@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+ul{
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0 !important;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.section-padding{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.section-margin{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.wrapper .btn{
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 50px;
+    
+}
+
+.wrapper .btn-lg{
+    padding: 10px 20px;
+}
+ .wrapper .btn-primary{
+    background-color: #0dc8ff;
+    border: 1px solid #0dc8ff;
+ }
+
+ .wrapper .btn-blue{
+    background-color: rgb(76, 145, 201);
+    border: 1px solid rgb(76, 145, 201);
+ }
+ 
+/*header*/
+
+ .main-menu{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.main-menu ul{
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+ .main-menu ul li a{
+    font-size: 17px;
+    text-decoration: none;
+    color: black;
+    align-items: center;
+ }
+
+ .main-header{
+    padding: 10px;
+    
+ }
+
+ /*main banner*/
+
+ .banner-caption{
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+ }
+ .banner-caption a{
+   gap: 20px;
+ }
+
+ .banner-caption span{
+    background-color: rgb(230, 232, 238);
+    color: #0059fd;
+    border-radius: 20px;
+    padding: 2px;
+    margin-bottom: 20px;
+    width: 330px;
+    text-align: center;
+    font-weight: 500;
+ }
+ .banner-caption h2{
+   font-size: 30px;
+   font-weight: bolder;
+ }
+
+.banner-caption .banner-btn{
+    margin-top: 10px;
+ }
+
+ .banner-btn .btn-lg{
+   color: white;
+ }
+
+ .main-banner .banner img{
+   margin-top: 20px;
+    height: 500px;
+    width: 700px;
+    margin-left: 50px;
+ }
+ 
+ /*about*/
+
+ .about{
+   border-radius: 30px;
+ }
+
+.about .container{
+   padding: 50px;
+   background-color:#0059fd;
+   border-radius: 50px;
+
+}
+.about-us-left-pic img{
+    height: auto;
+    width: 100%;
+ }
+
+.about-us-services{
+    background-color:white;
+    border-radius: 30px;
+    padding: 35px;
+    height: auto;
+    width: 100%px;
+ }
+
+ /*why choose us*/
+
+ .why-choose-us h2{
+    text-align: center;
+    margin-bottom: 80px;
+ }
+
+ .why-choose-us img{
+   margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+ .why-choose-us .col-lg-4{
+    text-align: center;
+ }
+
+ .why-choose-card{
+   margin: 0 auto ;
+   background-color: #e8ebf0;
+   width: 80px;
+   height: 80px;
+   border-radius: 50px;
+   display: flex;
+   justify-content: center;
+ }
+
+ /*cleaning services*/
+
+ .cleaning-services{
+    text-align: center;
+ }
+ .cleaning-services h2{
+    margin-bottom: 80px;
+ }
+ .cleaning-services img{
+    border-radius:50px;
+    display: block;
+    width: 100%;
+    padding: 30px;
+ }
+ .outer-div h5{
+    margin-bottom: 20px;
+ }
+ .cleaning-services a{
+    margin-top: 80px;
+}
+.outer-div{
+   background-color: #f3f5f7;
+   border-radius: 20px;
+}
+/*we are fast*/
+
+.we-are-fast .container{
+   background-color:#0057fe;
+   border-radius: 30px;
+   padding: 40px ;
+}
+.we-are-fast .row{
+   margin-top: 10px;
+}
+
+.our-stats-cards{
+   align-items: center;
+   text-align: center;
+   padding: 20px;
+   background-color: white;
+   margin-bottom: 10px;
+   border-radius: 20px;
+   display: block;
+}
+.our-stats-cards h3{
+   color: black;
+   font-weight: bold;
+}
+.our-stats-cards p{
+   color: black;
+}
+
+.we-are-fast-right-col {
+   padding: 50px;
+   color: white;
+}
+
+.our-stats-cards-img{
+   margin: 0 auto;
+   background-color: #e8ebf0;
+   width: 80px;
+   height: 80px;
+   border-radius: 50px;
+}
+
+.our-stats-cards-img img{
+   padding: 10px;
+}
+/* we-make-cleaning-easy*/
+
+.we-make-cleaning-easy a{
+   margin-top: 20px;
+}
+
+.we-make-cleaning-easy p{
+   margin-top: 20px;
+}
+
+/*our-customers-says*/
+
+.customers-says{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   margin-top: 80px;
+}
+
+.our-customers-says h2{
+   text-align: center
+}
+
+.our-customers-says-col p{
+   margin-top: 20px;
+}
+
+.blue-pill{
+    background-color: #0057fe;
+    border-radius: 20px;
+    height: 45px;
+    width: 250px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+.blue-pill img{
+   
+}
+
+.customers-says img {
+   height: 80px;
+   width: 80px;
+}
+
+.our-customers-says .btn{
+   margin-top: 80px;
+}
+.our-customers-says .left-right-btn{
+    text-align: center;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Pre Footer Bar */
+
+.pre-footer-bar{
+   background-color:#0057fe ;
+   text-align: center;
+   padding: 50px;
+}
+.pre-footer-bar h6{
+   display: flex;
+   font-weight: bold;
+}
+
+/* Footer */
+
+.footer .container{
+   padding: 50px;
+}
+.footer .col-lg-3 .h5{
+   display: block;
+}
+.footer h6{
+   font-weight: bold;
+   margin-bottom: 40px;
+}
+.footer img{
+   width: 210px;
+   margin-bottom: 40px;
+}
+
+.footer-links li a{
+        text-decoration: none;
+        color: black;
+    }
+
+.footer-links li{
+    margin-bottom: 5px;
+}
+
+/* End */
+
+.end .right a{
+   justify-content: end;
+}
+
+.end .left p{
+   margin-top: 20px;
+}
+.end{
+   margin-bottom: 20px;
+}
+
+
+
+
